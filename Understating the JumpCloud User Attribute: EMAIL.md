@@ -10,6 +10,6 @@ A JumpCloud user can only be configured with a **single email address**.
 
 
 
-|Percent Complete|0%|
+|Percent Complete|30%|
 |-------------| -------------  |
 |[Previous Page](https://github.com/scottd3v/JumpCloudX/wiki/What-You-Need-to-Know:-JumpCloud-User-Accounts)|[Next Page](https://github.com/scottd3v/JumpCloudX/wiki/Understating-the-JumpCloud-User-Attribute:-USERNAME)|

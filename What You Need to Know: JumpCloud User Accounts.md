@@ -10,6 +10,6 @@ All aspects of a JumpCloud user can be modified after user creation **except for
 
 Let's dive into the attributes that drive the JumpCloud end user experience.
 
-|Percent Complete|0%|
+|Percent Complete|20%|
 |-------------| -------------  |
 |[Previous Page](https://github.com/scottd3v/JumpCloudX/wiki/What-You-Need-to-Know:-JumpCloud-Administrator-Accounts)|[Next Page](https://github.com/scottd3v/JumpCloudX/wiki/Understating-the-JumpCloud-User-Attribute:-EMAIL)|

@@ -11,6 +11,6 @@ Regardless of operating system the JumpCloud agent **cannot be installed** on ma
 
 The JumpCloud agent can only takeover existing local system user accounts. Any **Domain** or **Mobile** user accounts must be converted to local system accounts prior to JumpCloud agent installation and account takeover.
 
-|Percent Complete|0%|
+|Percent Complete|50%|
 |-------------| -------------  |
 |[Previous Page](https://github.com/scottd3v/JumpCloudX/wiki/Understating-the-JumpCloud-User-Attribute:-USERNAME)|[Next Page](https://github.com/scottd3v/JumpCloudX/wiki/What-can-the-JumpCloud-agent-do%3F)|

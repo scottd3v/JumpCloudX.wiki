@@ -19,6 +19,6 @@ An email address can only be registered as a JumpCloud Administrator on a single
 Because JumpCloud Administrator Accounts are different from JumpCloud User Accounts these accounts have specific password reset links which can be found on the [associated login page](https://console.jumpcloud.com/login).
 
 
-|Percent Complete|0%|
+|Percent Complete|10%|
 |-------------| -------------  |
 |[Previous Page](https://github.com/scottd3v/JumpCloudX/wiki)|[Next Page](https://github.com/scottd3v/JumpCloudX/wiki/What-You-Need-to-Know:-JumpCloud-User-Accounts)|

@@ -15,6 +15,6 @@ Special consideration should be given to the naming convention used when populat
 If you wish to rename the username of a JumpCloud user the best practice is to delete the user and then recreate them with the updated username.
 
 
-|Percent Complete|0%|
+|Percent Complete|40%|
 |-------------| -------------  |
 |[Previous Page](https://github.com/scottd3v/JumpCloudX/wiki/Understating-the-JumpCloud-User-Attribute:-EMAIL)|[Next Page](https://github.com/scottd3v/JumpCloudX/wiki/What-You-Need-to-Know:-The-JumpCloud-Agent)|

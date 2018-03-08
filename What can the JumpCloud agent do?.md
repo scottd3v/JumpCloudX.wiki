@@ -29,6 +29,6 @@ If you wish to use the JumpCloud agent to delete local user accounts this *can* 
 
 Be very careful and fully test any JumpCloud commands that have the ability to cause major system impact in a sandbox test environment before deploying to your production systems.
 
-|Percent Complete|0%|
+|Percent Complete|60%|
 |-------------| -------------  |
 |[Previous Page](https://github.com/scottd3v/JumpCloudX/wiki/What-You-Need-to-Know:-The-JumpCloud-Agent)|[Next Page](https://github.com/scottd3v/JumpCloudX/wiki/Installing-the-JumpCloud-Agent)|

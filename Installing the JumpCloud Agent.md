@@ -17,6 +17,6 @@ The **JumpCloud Connect Key** can only be used to install the JumpCloud agent an
 If your end users have administrative rights on their systems you **can share**  your organizations **JumpCloud Connect Key** with them and provide them with the JumpCloud agent installation media to allow them to install the JumpCloud Agent and add their systems to your JumpCloud organization.
 
 
-|Percent Complete|0%|
+|Percent Complete|70%|
 |-------------| -------------  |
 |[Previous Page](https://github.com/scottd3v/JumpCloudX/wiki/What-can-the-JumpCloud-agent-do%3F)|[Next Page](https://github.com/scottd3v/JumpCloudX/wiki/The-Test:-The-JumpCloud-Agent-and-Account-Takeover)|
