@@ -17,4 +17,4 @@ If you wish to rename the username of a JumpCloud user the best practice is to d
 
 |Percent Complete|0%|
 |-------------| -------------  |
-|[Previous Page]()|[Next Page]()|
+|[Previous Page](https://github.com/scottd3v/JumpCloudX/wiki/Understating-the-JumpCloud-User-Attribute:-EMAIL)|[Next Page](https://github.com/scottd3v/JumpCloudX/wiki/What-You-Need-to-Know:-The-JumpCloud-Agent)|

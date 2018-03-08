@@ -31,4 +31,4 @@ Be very careful and fully test any JumpCloud commands that have the ability to c
 
 |Percent Complete|0%|
 |-------------| -------------  |
-|[Previous Page]()|[Next Page]()|
+|[Previous Page](https://github.com/scottd3v/JumpCloudX/wiki/What-You-Need-to-Know:-The-JumpCloud-Agent)|[Next Page](https://github.com/scottd3v/JumpCloudX/wiki/Installing-the-JumpCloud-Agent)|

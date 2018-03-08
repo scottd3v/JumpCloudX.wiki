@@ -19,4 +19,4 @@ If your end users have administrative rights on their systems you **can share** 
 
 |Percent Complete|0%|
 |-------------| -------------  |
-|[Previous Page]()|[Next Page]()|
+|[Previous Page](https://github.com/scottd3v/JumpCloudX/wiki/What-can-the-JumpCloud-agent-do%3F)|[Next Page]()|

@@ -13,4 +13,4 @@ The JumpCloud agent can only takeover existing local system user accounts. Any *
 
 |Percent Complete|0%|
 |-------------| -------------  |
-|[Previous Page]()|[Next Page]()|
+|[Previous Page](https://github.com/scottd3v/JumpCloudX/wiki/Understating-the-JumpCloud-User-Attribute:-USERNAME)|[Next Page](https://github.com/scottd3v/JumpCloudX/wiki/What-can-the-JumpCloud-agent-do%3F)|

@@ -12,4 +12,4 @@ Let's dive into the attributes that drive the JumpCloud end user experience.
 
 |Percent Complete|0%|
 |-------------| -------------  |
-|[Previous Page]()|[Next Page]()|
+|[Previous Page](https://github.com/scottd3v/JumpCloudX/wiki/What-You-Need-to-Know:-JumpCloud-Administrator-Accounts)|[Next Page](https://github.com/scottd3v/JumpCloudX/wiki/Understating-the-JumpCloud-User-Attribute:-EMAIL)|
