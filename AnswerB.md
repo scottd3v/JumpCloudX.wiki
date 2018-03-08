@@ -6,4 +6,4 @@ The JumpCloud Agent will not create user billy.fence on the machine and return a
 
 The JumpCloud agent does as it is told. If we refer back to [What can the JumpCloud agent do] you'll see the JumpCloud agent does not have the ability to verify the usernames of existing user accounts.
 
-[Click here to navigate back to the test and try again]()
+[Click here to navigate back to the test and try again](https://github.com/scottd3v/JumpCloudX/wiki/The-Test:-The-JumpCloud-Agent-and-Account-Takeover#your-answer)

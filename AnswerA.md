@@ -11,4 +11,4 @@ bill.fence != billy.Fence
 
 The JumpCloud agent also does not have the ability to rename existing system user accounts!
 
-[Click here to navigate back to the test and try again]()
+[Click here to navigate back to the test and try again](https://github.com/scottd3v/JumpCloudX/wiki/The-Test:-The-JumpCloud-Agent-and-Account-Takeover#your-answer)
