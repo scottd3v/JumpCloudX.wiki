@@ -2,7 +2,7 @@
 
 JumpCloud administrator accounts are **completely separate accounts** from JumpCloud user accounts and are **not subject** to JumpCloud licensing.
 
-To create, edit, or remove a JumpCloud administrator navigate to the settings by clicking the drop-down icon in the top right corner of the admin console and select 'Administrators'.
+To create, edit, or remove a JumpCloud administrator navigate to the Administrator settings by clicking the drop-down icon in the top right corner of the admin console and select 'Administrators'.
 
 #### Troubleshooting Tips:
 
