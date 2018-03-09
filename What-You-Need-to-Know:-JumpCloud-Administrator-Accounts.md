@@ -14,7 +14,7 @@ An email address can only be registered as a JumpCloud Administrator on a single
 
     * Have the administrator [contact JumpCloud support](support@jumpcloud.com) **from the email address in question** and request an organization delete.
 
-Because JumpCloud Administrator Accounts are different from JumpCloud User Accounts these accounts have specific password reset links which can be found on the [associated login pages](https://console.jumpcloud.com/login).
+* Because JumpCloud Administrator Accounts are different from JumpCloud User Accounts these accounts have specific password reset links which can be found on the [associated login pages](https://console.jumpcloud.com/login).
 
 
 |Percent Complete|10%|
