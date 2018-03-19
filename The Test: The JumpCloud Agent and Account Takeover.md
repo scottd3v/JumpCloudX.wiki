@@ -1,16 +1,18 @@
 <!---
-Page 9 
+Page 9
 -->
 
 
 ## The Test: The JumpCloud Agent and Account Takeover
 
 
-Time to test what you've learned and prove you're ready for the next step.
+Time to test what you've learned and prove you're ready for the next step: Importing users to JumpCloud.
 
-### The Situation
+#### The Situation
 
 Steve Jabs is a new JumpCloud administrator who is onboarding to JumpCloud and **did not complete** the JumpCloud Onboarding Decision Tree.
+
+Steve is in the process of binding his JumpCloud users to his JumpCloud systems.
 
 The below attributes define the JumpCloud user **billy.fence** who Steve imported into JumpCloud using the Office 365 import utility.
 
@@ -20,11 +22,9 @@ The below attributes define the JumpCloud user **billy.fence** who Steve importe
 | FirstName |     Billy     |
 | LastName     |       Fence  |
 
-Steve is binding his JumpCloud users to his JumpCloud systems.
+The system **bill.fence.mac** is a Mac system and has three existing local system user accounts with usernames:
 
-The system **bill.fence.mac** is a Mac system and has three existing user accounts on it that were present prior to installing the JumpCloud agent.
 
-The usernames of the existing local system user accounts on **bill.fence.mac**  are:
 
 | **bill.fence**      
 | ---      |
@@ -33,16 +33,15 @@ The usernames of the existing local system user accounts on **bill.fence.mac**  
 
 
 
-### The Action
+#### The Action
 
 Steve intends to takeover Billy's existing account and binds JumpCloud user **billy.fence** to the JumpCloud system **bill.fence.mac**.
 
-### The Question
+#### The Question
 
-What action will the JumpCloud agent make on the system **bill.fence.mac** when Steve saves the association between JumpCloud user **billy.fence** and JumpCloud system **bill.fence.mac** in the JumpCloud admin console?
+What action will the JumpCloud agent make on the system **bill.fence.mac** when Steve saves the association between JumpCloud user **billy.fence** and JumpCloud system **bill.fence.mac**?
 
-
-### Your Answer
+##### Select the correct answer to proceed to the next step:
 
 [**A:**  The JumpCloud Agent will rename the existing bill.fence account to billy.fence and takeover the account](https://github.com/scottd3v/JumpCloudX/wiki/AnswerA)
 
