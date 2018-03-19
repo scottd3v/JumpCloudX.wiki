@@ -1,3 +1,7 @@
+<!---
+Page 4 
+-->
+
 ## Understating the JumpCloud User Attribute: EMAIL
 
 JumpCloud user receive account activation emails, password reset links, and log into the [JumpCloud User Portal](https://console.jumpcloud.com/login) with their JumpCloud email.

@@ -1,3 +1,8 @@
+<!---
+Page 3 
+-->
+
+
 ## What You Need to Know: JumpCloud User Accounts
 
 **Before** creating your first JumpCloud user it is important to understand the attributes that define a user in JumpCloud and how these attributes contribute to the JumpCloud end user experience.
