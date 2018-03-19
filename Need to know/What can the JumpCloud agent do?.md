@@ -1,28 +1,15 @@
 <!---
-Page 7 
+Page 7
 -->
 
 
 ## What can the JumpCloud agent do?
 
-  The JumpCloud agent can:
-
-  1. Create new local system user accounts
-
-  2. Takeover existing local system user accounts
-
-  3. Deploy JumpCloud commands
-
-  4. Enforce JumpCloud system policies
-
-
-The JumpCloud agent interacts with local system user accounts and has the ability to:
-
-1. Update local user account passwords
-
-2. Enable local user accounts
-
-3. Disable local user accounts
+| The JumpCloud agent can| The JumpCloud agent interacts with local system user accounts and can|
+| ------------- |-------------|
+| Create new local system user accounts    | Update local user account passwords|
+| Takeover existing local system user accounts| Enable local user accounts |   
+| Deploy JumpCloud commands and enforce JumpCloud system policies | Disable local user accounts      |   
 
 The JumpCloud agent **does not** delete local user accounts when system permissions are removed from a JumpCloud managed user on a JumpCloud system.
 
