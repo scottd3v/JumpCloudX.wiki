@@ -4,8 +4,6 @@ Page 1
 
 ## Welcome to the JumpCloud Onboarding Decision Tree
 
-![Test](https://raw.githubusercontent.com/scottd3v/JumpCloudX/master/Experimental%20Functions/JCDeploy_HighLevel.svg)
-
 Welcome to the JumpCloud onboarding decision tree!   
 
 This self-paced interactive decision support tool will walk you through the core concepts and 'gotchas' of the JumpCloud platform and highlight the best practices for onboarding to JumpCloud based on your organizations specific needs.
