@@ -2,9 +2,6 @@
 Page 1 
 -->
 
-
-<img src="https://github.com/scottd3v/JumpCloudX/blob/master/JCDeploy_NeeDeployment.svg">
-
 ## Welcome to the JumpCloud Onboarding Decision Tree
 
 Welcome to the JumpCloud onboarding decision tree!   
